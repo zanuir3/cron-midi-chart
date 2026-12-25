@@ -1,0 +1,1 @@
+Plots a minimal ASCII bar chart of per-hour MIDI render jobs from clipboard crontab diffs, supporting a -q flag to omit the header.
